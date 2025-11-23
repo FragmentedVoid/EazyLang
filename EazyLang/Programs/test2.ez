@@ -1,0 +1,18 @@
+x = 4
+y = 10
+v = 2
+z = 2.5
+x + y
+x + z
+x * y
+y / x
+x / z
+x / v
+(x + 16) * y
+"Hello" + " World"
+word1 = "bing"
+word2 = " chilling"
+word1
+word1 + word2
+
+
